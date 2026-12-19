@@ -1,9 +1,9 @@
 ![](https://img.shields.io/badge/Signed-No-FF3333)
 ![](https://img.shields.io/badge/Game-TM-blue)
 
-# PluginTemplate
+# Layers
 
-A template for writing plugins more easily.
+Inspect UI layers.
 
 <!-- ![Signed](https://img.shields.io/badge/Signed-Yes-00AA00) -->
 <!-- ![Signed](https://img.shields.io/badge/Signed-School_Mode-CC1199) -->
